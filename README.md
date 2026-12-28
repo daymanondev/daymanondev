@@ -45,11 +45,39 @@
 
 ---
 
-### Shipped in Production *(Private & Client Work)*
+### Shipped Mobile & Production Apps *(Built with Paseo Factory)*
 
-- **Offline-First Native POS Terminals** — Built production iOS/iPadOS (`Swift` / `SwiftUI`) & Android (`Kotlin`) point-of-sale terminals with ESC/POS thermal printer integration, local sync, and European fiscal compliance.
-- **Autonomous Release & Local Cloud** — Engineered a self-hosted Mac mini orchestration engine (`Go`) alongside automated App Store & Google Play build/release pipelines.
-- **Full-Stack Web & Desktop Platforms** — Delivered end-to-end `Next.js`, `TypeScript`, `Go`, `PostgreSQL`, and `Electron` products from architecture to store/cloud rollout.
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <strong>🖨️ PrintConnect</strong><br/>
+      Native ESC/POS thermal receipt printing app for Wi-Fi, BLE, Bluetooth &amp; USB printers across 8 languages — free, zero ads, zero tracking.<br/><br/>
+      <a href="https://apps.apple.com/app/printconnect/id6833554026"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=apple&logoColor=white" alt="PrintConnect on App Store" /></a>
+      <a href="https://play.google.com/store/apps/details?id=vn.duriangem.printconnect"><img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=34A853" alt="PrintConnect on Google Play" /></a><br/>
+      <code>SwiftUI</code> · <code>Kotlin</code> · <code>ESC/POS</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong>🧾 BDPOS — EET 2.0</strong><br/>
+      Offline-first native Android POS terminal for retail &amp; hospitality in Europe — kitchen station routing, Comgate card payments, thermal receipts &amp; offline A4 PDF invoices.<br/><br/>
+      <a href="https://play.google.com/store/apps/details?id=eu.bdpos.pos"><img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=34A853" alt="BDPOS on Google Play" /></a><br/>
+      <code>Kotlin</code> · <code>Jetpack Compose</code> · <code>POS</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>🎉 Pati Game</strong><br/>
+      Cross-platform social party game shipped end-to-end on iOS &amp; Android with interactive game modes and custom audio.<br/><br/>
+      <a href="https://apps.apple.com/app/pati-game/id6449399934"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=apple&logoColor=white" alt="Pati Game on App Store" /></a>
+      <a href="https://play.google.com/store/apps/details?id=vn.duriangem.patigame"><img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=34A853" alt="Pati Game on Google Play" /></a><br/>
+      <code>React Native</code> · <code>TypeScript</code> · <code>iOS &amp; Android</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong>⚙️ Autonomous Release &amp; Full-Stack Systems <em>(Private)</em></strong><br/>
+      Self-hosted Mac mini orchestration engine (<code>Go</code>), automated App Store &amp; Google Play release pipelines, and full-stack <code>Next.js</code> / <code>Go</code> / <code>PostgreSQL</code> client platforms.<br/><br/>
+      <code>Go</code> · <code>Next.js</code> · <code>PostgreSQL</code> · <code>CI/CD</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
