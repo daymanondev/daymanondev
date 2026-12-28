@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 268" width="880" height="268" role="img" aria-label="Commit Velocity — 5,145 contributions in the last 52 weeks">
+  <defs>
+    <linearGradient id="vel-light-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1a7f37"/>
+      <stop offset="100%" stop-color="#0969da"/>
+    </linearGradient>
+    <linearGradient id="vel-light-stroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1a7f37"/>
+      <stop offset="55%" stop-color="#2da44e"/>
+      <stop offset="100%" stop-color="#0969da"/>
+    </linearGradient>
+    <linearGradient id="vel-light-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a7f37" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#0969da" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="vel-light-clip">
+      <rect x="1" y="1" width="878" height="266" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+  </style>
+
+  <!-- Outer card -->
+  <rect x="1" y="1" width="878" height="266" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <g clip-path="url(#vel-light-clip)">
+    <rect x="0" y="0" width="880" height="3" fill="url(#vel-light-accent)"/>
+  </g>
+
+  <!-- Header row -->
+  <circle cx="34" cy="29" r="4" fill="#2da44e"/>
+  <text x="46" y="33" class="mono" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#1f2328">COMMIT VELOCITY · LAST 52 WEEKS</text>
+
+  <rect x="558.8" y="17" width="293.2" height="24" rx="12" fill="#eef2f6" stroke="#d0d7de" stroke-width="1"/>
+  <text x="705.4" y="33" text-anchor="middle" class="mono" font-size="10.5" fill="#32383f">5,145 total · peak 1,054/wk · avg 98/wk</text>
+
+  <!-- Gridlines & Y labels -->
+  
+        <line x1="54" y1="192.0" x2="848.0" y2="192.0" stroke="#e6eaef" stroke-width="1" stroke-dasharray="none"/>
+        <text x="44" y="196.0" text-anchor="end" class="mono" font-size="10.5" fill="#59636e">0</text>
+      
+        <line x1="54" y1="156.7" x2="848.0" y2="156.7" stroke="#e6eaef" stroke-width="1" stroke-dasharray="3 4"/>
+        <text x="44" y="160.7" text-anchor="end" class="mono" font-size="10.5" fill="#59636e">360</text>
+      
+        <line x1="54" y1="121.3" x2="848.0" y2="121.3" stroke="#e6eaef" stroke-width="1" stroke-dasharray="3 4"/>
+        <text x="44" y="125.3" text-anchor="end" class="mono" font-size="10.5" fill="#59636e">720</text>
+      
+        <line x1="54" y1="86.0" x2="848.0" y2="86.0" stroke="#e6eaef" stroke-width="1" stroke-dasharray="3 4"/>
+        <text x="44" y="90.0" text-anchor="end" class="mono" font-size="10.5" fill="#59636e">1080</text>
+      
+
+  <!-- Area & smooth line -->
+  <path d="M 54.00 185.23 C 59.19 187.49, 64.38 192.00, 69.57 192.00 C 74.76 192.00, 79.95 192.00, 85.14 192.00 C 90.33 192.00, 95.52 192.00, 100.71 192.00 C 105.90 192.00, 111.08 192.00, 116.27 192.00 C 121.46 192.00, 126.65 192.00, 131.84 192.00 C 137.03 192.00, 142.22 192.00, 147.41 192.00 C 152.60 192.00, 157.79 192.00, 162.98 192.00 C 168.17 192.00, 173.36 192.00, 178.55 192.00 C 183.74 192.00, 188.93 191.71, 194.12 191.71 C 199.31 191.71, 204.50 192.00, 209.69 192.00 C 214.88 192.00, 220.07 192.00, 225.25 192.00 C 230.44 192.00, 235.63 192.00, 240.82 192.00 C 246.01 192.00, 251.20 190.63, 256.39 190.63 C 261.58 190.63, 266.77 191.38, 271.96 191.61 C 277.15 191.84, 282.34 192.00, 287.53 192.00 C 292.72 192.00, 297.91 191.67, 303.10 191.41 C 308.29 191.15, 313.48 190.43, 318.67 190.43 C 323.86 190.43, 329.05 191.51, 334.24 191.51 C 339.42 191.51, 344.61 191.31, 349.80 191.31 C 354.99 191.31, 360.18 192.00, 365.37 192.00 C 370.56 192.00, 375.75 192.00, 380.94 192.00 C 386.13 192.00, 391.32 192.00, 396.51 192.00 C 401.70 192.00, 406.89 192.00, 412.08 192.00 C 417.27 192.00, 422.46 190.04, 427.65 190.04 C 432.84 190.04, 438.03 191.90, 443.22 191.90 C 448.41 191.90, 453.59 186.80, 458.78 186.80 C 463.97 186.80, 469.16 192.00, 474.35 192.00 C 479.54 192.00, 484.73 192.00, 489.92 192.00 C 495.11 192.00, 500.30 182.97, 505.49 182.97 C 510.68 182.97, 515.87 185.24, 521.06 186.70 C 526.25 188.16, 531.44 191.51, 536.63 191.71 C 541.82 191.90, 547.01 191.89, 552.20 191.90 C 557.39 191.91, 562.58 192.00, 567.76 192.00 C 572.95 192.00, 578.14 190.33, 583.33 190.33 C 588.52 190.33, 593.71 192.00, 598.90 192.00 C 604.09 192.00, 609.28 192.00, 614.47 192.00 C 619.66 192.00, 624.85 189.51, 630.04 188.07 C 635.23 186.63, 640.42 186.23, 645.61 183.36 C 650.80 180.50, 655.99 173.84, 661.18 170.90 C 666.37 167.95, 671.56 168.26, 676.75 165.70 C 681.93 163.13, 687.12 155.49, 692.31 155.49 C 697.50 155.49, 702.69 180.22, 707.88 180.22 C 713.07 180.22, 718.26 167.43, 723.45 152.15 C 728.64 136.87, 733.83 88.55, 739.02 88.55 C 744.21 88.55, 749.40 146.75, 754.59 146.75 C 759.78 146.75, 764.97 145.18, 770.16 145.18 C 775.35 145.18, 780.54 167.36, 785.73 170.70 C 790.92 174.04, 796.10 174.04, 801.29 174.04 C 806.48 174.04, 811.67 149.70, 816.86 149.70 C 822.05 149.70, 827.24 153.44, 832.43 159.61 C 837.62 165.78, 842.81 177.67, 848.00 186.70 L 848.00 192.00 L 54.00 192.00 Z" fill="url(#vel-light-fill)"/>
+  <path d="M 54.00 185.23 C 59.19 187.49, 64.38 192.00, 69.57 192.00 C 74.76 192.00, 79.95 192.00, 85.14 192.00 C 90.33 192.00, 95.52 192.00, 100.71 192.00 C 105.90 192.00, 111.08 192.00, 116.27 192.00 C 121.46 192.00, 126.65 192.00, 131.84 192.00 C 137.03 192.00, 142.22 192.00, 147.41 192.00 C 152.60 192.00, 157.79 192.00, 162.98 192.00 C 168.17 192.00, 173.36 192.00, 178.55 192.00 C 183.74 192.00, 188.93 191.71, 194.12 191.71 C 199.31 191.71, 204.50 192.00, 209.69 192.00 C 214.88 192.00, 220.07 192.00, 225.25 192.00 C 230.44 192.00, 235.63 192.00, 240.82 192.00 C 246.01 192.00, 251.20 190.63, 256.39 190.63 C 261.58 190.63, 266.77 191.38, 271.96 191.61 C 277.15 191.84, 282.34 192.00, 287.53 192.00 C 292.72 192.00, 297.91 191.67, 303.10 191.41 C 308.29 191.15, 313.48 190.43, 318.67 190.43 C 323.86 190.43, 329.05 191.51, 334.24 191.51 C 339.42 191.51, 344.61 191.31, 349.80 191.31 C 354.99 191.31, 360.18 192.00, 365.37 192.00 C 370.56 192.00, 375.75 192.00, 380.94 192.00 C 386.13 192.00, 391.32 192.00, 396.51 192.00 C 401.70 192.00, 406.89 192.00, 412.08 192.00 C 417.27 192.00, 422.46 190.04, 427.65 190.04 C 432.84 190.04, 438.03 191.90, 443.22 191.90 C 448.41 191.90, 453.59 186.80, 458.78 186.80 C 463.97 186.80, 469.16 192.00, 474.35 192.00 C 479.54 192.00, 484.73 192.00, 489.92 192.00 C 495.11 192.00, 500.30 182.97, 505.49 182.97 C 510.68 182.97, 515.87 185.24, 521.06 186.70 C 526.25 188.16, 531.44 191.51, 536.63 191.71 C 541.82 191.90, 547.01 191.89, 552.20 191.90 C 557.39 191.91, 562.58 192.00, 567.76 192.00 C 572.95 192.00, 578.14 190.33, 583.33 190.33 C 588.52 190.33, 593.71 192.00, 598.90 192.00 C 604.09 192.00, 609.28 192.00, 614.47 192.00 C 619.66 192.00, 624.85 189.51, 630.04 188.07 C 635.23 186.63, 640.42 186.23, 645.61 183.36 C 650.80 180.50, 655.99 173.84, 661.18 170.90 C 666.37 167.95, 671.56 168.26, 676.75 165.70 C 681.93 163.13, 687.12 155.49, 692.31 155.49 C 697.50 155.49, 702.69 180.22, 707.88 180.22 C 713.07 180.22, 718.26 167.43, 723.45 152.15 C 728.64 136.87, 733.83 88.55, 739.02 88.55 C 744.21 88.55, 749.40 146.75, 754.59 146.75 C 759.78 146.75, 764.97 145.18, 770.16 145.18 C 775.35 145.18, 780.54 167.36, 785.73 170.70 C 790.92 174.04, 796.10 174.04, 801.29 174.04 C 806.48 174.04, 811.67 149.70, 816.86 149.70 C 822.05 149.70, 827.24 153.44, 832.43 159.61 C 837.62 165.78, 842.81 177.67, 848.00 186.70" fill="none" stroke="url(#vel-light-stroke)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Peak highlight dot & pill -->
+  <circle cx="739.02" cy="88.55" r="9" fill="#0969da" opacity="0.20"/>
+  <circle cx="739.02" cy="88.55" r="4" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
+  <rect x="686.5" y="54.6" width="105.10000000000001" height="21" rx="6" fill="#ddf4ff" stroke="#0969da" stroke-width="1"/>
+  <text x="739.0" y="68.6" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#0969da">peak 1,054/wk</text>
+
+  <!-- Month labels -->
+  <text x="54.0" y="210" class="mono" font-size="10.5" fill="#59636e">Jan</text>
+  <text x="116.3" y="210" class="mono" font-size="10.5" fill="#59636e">Feb</text>
+  <text x="178.5" y="210" class="mono" font-size="10.5" fill="#59636e">Mar</text>
+  <text x="256.4" y="210" class="mono" font-size="10.5" fill="#59636e">Apr</text>
+  <text x="318.7" y="210" class="mono" font-size="10.5" fill="#59636e">May</text>
+  <text x="396.5" y="210" class="mono" font-size="10.5" fill="#59636e">Jun</text>
+  <text x="458.8" y="210" class="mono" font-size="10.5" fill="#59636e">Jul</text>
+  <text x="521.1" y="210" class="mono" font-size="10.5" fill="#59636e">Aug</text>
+  <text x="598.9" y="210" class="mono" font-size="10.5" fill="#59636e">Sep</text>
+  <text x="661.2" y="210" class="mono" font-size="10.5" fill="#59636e">Oct</text>
+  <text x="723.5" y="210" class="mono" font-size="10.5" fill="#59636e">Nov</text>
+  <text x="801.3" y="210" class="mono" font-size="10.5" fill="#59636e">Dec</text>
+
+  <!-- Bottom stat callouts -->
+  
+        <rect x="28" y="224" width="196" height="32" rx="8" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+        <text x="40" y="244" class="mono" font-size="9.5" font-weight="600" fill="#59636e">PEAK DAY</text>
+        <text x="212" y="244" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#2da44e">269 commits</text>
+      
+        <rect x="237" y="224" width="196" height="32" rx="8" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+        <text x="249" y="244" class="mono" font-size="9.5" font-weight="600" fill="#59636e">ACTIVE DAYS</text>
+        <text x="421" y="244" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#1f2328">144 / 366</text>
+      
+        <rect x="446" y="224" width="196" height="32" rx="8" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+        <text x="458" y="244" class="mono" font-size="9.5" font-weight="600" fill="#59636e">LONGEST STREAK</text>
+        <text x="630" y="244" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#0969da">84 days</text>
+      
+        <rect x="655" y="224" width="196" height="32" rx="8" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+        <text x="667" y="244" class="mono" font-size="9.5" font-weight="600" fill="#59636e">REPOS TOUCHED</text>
+        <text x="839" y="244" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#1f2328">52 repos</text>
+      
+</svg>
