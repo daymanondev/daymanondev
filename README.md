@@ -10,6 +10,7 @@
   <a href="https://www.linkedin.com/in/dung-pham-5b239a248"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:dungpasoftware@gmail.com"><img src="https://img.shields.io/badge/Email-dungpasoftware%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/dung-pham-5b239a248"><img src="https://img.shields.io/badge/Status-Open%20to%20Senior%20%26%20Freelance-238636?style=flat-square" alt="Open to Senior & Freelance" /></a>
+  <a href="https://gitranks.com/profile/daymanondev"><img src="https://gitranks.com/badge/user/daymanondev/rank.svg?by=contributions" alt="daymanondev on GitRanks: contrib rank #214,497 · top 7%" /></a>
 </p>
 
 ---
