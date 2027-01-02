@@ -51,11 +51,12 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <strong>🖨️ PrintConnect</strong><br/>
-      Native ESC/POS thermal receipt printing app for Wi-Fi, BLE, Bluetooth &amp; USB printers across 8 languages — free, zero ads, zero tracking.<br/><br/>
+      <a href="https://printconnect-web.dungpasoftware.workers.dev"><strong>🖨️ PrintConnect</strong></a><br/>
+      Native ESC/POS thermal receipt printing app &amp; companion web toolkit for Wi-Fi, BLE, Bluetooth &amp; USB printers across 8 languages — free, zero ads, zero tracking.<br/><br/>
+      <a href="https://printconnect-web.dungpasoftware.workers.dev"><img src="https://img.shields.io/badge/Website-FF4F00?style=flat-square&logo=cloudflare&logoColor=white" alt="PrintConnect Website" /></a>
       <a href="https://apps.apple.com/app/printconnect/id6833554026"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=apple&logoColor=white" alt="PrintConnect on App Store" /></a>
       <a href="https://play.google.com/store/apps/details?id=vn.duriangem.printconnect"><img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=34A853" alt="PrintConnect on Google Play" /></a><br/>
-      <code>SwiftUI</code> · <code>Kotlin</code> · <code>ESC/POS</code>
+      <code>SwiftUI</code> · <code>Kotlin</code> · <code>Astro</code> · <code>ESC/POS</code>
     </td>
     <td width="50%" valign="top">
       <strong>🧾 BDPOS — EET 2.0</strong><br/>
